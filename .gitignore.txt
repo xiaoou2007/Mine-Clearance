@@ -1,0 +1,47 @@
+# 编译输出文件夹
+x64/
+Debug/
+Release/
+Win32/
+ARM64/
+ipch/
+*.iobj
+*.ipdb
+
+# Visual Studio 临时文件和缓存
+.vs/
+*.sln.ide/
+*.sln.cache/
+*.VC.db
+*.VC.opendb
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 编译中间文件
+*.obj
+*.o
+*.lib
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.tlog
+*.log
+*.lastbuildstate
+
+# 预编译头文件
+*.pch
+*.gch
+
+# 打包文件
+*.zip
+*.7z
+*.rar
+
+# 操作系统生成的文件
+Thumbs.db
+.DS_Store
+Desktop.ini

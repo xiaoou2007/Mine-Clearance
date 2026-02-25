@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C\u9879\u76EE\\\u626B\u96F7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{670A3251-C1C4-4B1F-A0BE-AC3FC01B5226}|\u626B\u96F7.vcxproj|D:\\C\u9879\u76EE\\\u626B\u96F7\\game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{670A3251-C1C4-4B1F-A0BE-AC3FC01B5226}|\u626B\u96F7.vcxproj|solutionrelative:game.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{670A3251-C1C4-4B1F-A0BE-AC3FC01B5226}|\u626B\u96F7.vcxproj|D:\\C\u9879\u76EE\\\u626B\u96F7\\\u626B\u96F7.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{670A3251-C1C4-4B1F-A0BE-AC3FC01B5226}|\u626B\u96F7.vcxproj|solutionrelative:\u626B\u96F7.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{670A3251-C1C4-4B1F-A0BE-AC3FC01B5226}|\u626B\u96F7.vcxproj|D:\\C\u9879\u76EE\\\u626B\u96F7\\game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{670A3251-C1C4-4B1F-A0BE-AC3FC01B5226}|\u626B\u96F7.vcxproj|solutionrelative:game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "game.h",
+              "DocumentMoniker": "D:\\C\u9879\u76EE\\\u626B\u96F7\\game.h",
+              "RelativeDocumentMoniker": "game.h",
+              "ToolTip": "D:\\C\u9879\u76EE\\\u626B\u96F7\\game.h",
+              "RelativeToolTip": "game.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-10-10T03:41:47.257Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "game.c",
+              "DocumentMoniker": "D:\\C\u9879\u76EE\\\u626B\u96F7\\game.c",
+              "RelativeDocumentMoniker": "game.c",
+              "ToolTip": "D:\\C\u9879\u76EE\\\u626B\u96F7\\game.c",
+              "RelativeToolTip": "game.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-10T03:42:28.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u626B\u96F7.c",
+              "DocumentMoniker": "D:\\C\u9879\u76EE\\\u626B\u96F7\\\u626B\u96F7.c",
+              "RelativeDocumentMoniker": "\u626B\u96F7.c",
+              "ToolTip": "D:\\C\u9879\u76EE\\\u626B\u96F7\\\u626B\u96F7.c",
+              "RelativeToolTip": "\u626B\u96F7.c",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-10-10T03:40:26.159Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
